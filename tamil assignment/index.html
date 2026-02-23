@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+    }
+
+    .container{
+      background: white;
+      padding: 40px;
+      width: 90%;
+      max-width: 400px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    }
+
+    h1{
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    p{
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    input{
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    button{
+      width: 100%;
+      padding: 12px;
+      background: #1e3c72;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover{
+      background: #5f195c;
+    }
+
+    .error{
+      color: red;
+      margin-top: 10px;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h4>வணக்கம் 
+கணினி பயன்பாட்டுத் துறை 
+இரண்டாம் ஆண்டு மாணவன் குருசங்கர் அவர்களின் ஒப்படைப்பிற்கு தங்களை வரவேற்கிறோம்</h4>
+<br>
+    <p>கடவுச்சொல்லை உள்ளிடவும்</p>
+
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="checkPassword()">தொடர்க</button>
+
+    <p class="error" id="errorMsg">தவறான கடவுச்சொல் 😢</p>
+  </div>
+
+  <script>
+    function checkPassword(){
+      let pass = document.getElementById("password").value;
+      let errorMsg = document.getElementById("errorMsg");
+
+      // Correct password
+      let correctPassword = "1234";
+
+      if(pass === correctPassword){
+        window.location.href = "main.html"; // redirect
+      } 
+      else {
+        errorMsg.style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>

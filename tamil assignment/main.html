@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>தமிழ் ஒப்படைப்பு</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:white;
+    }
+
+    /* Navbar */
+    nav{
+      background-color: #222;
+      color:white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h2{
+      font-size: 24px;
+  
+    }
+
+    nav ul{
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a{
+      text-decoration: none;
+      color:white;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover{
+      color: orange;
+    }
+
+    /* Hero Section */
+    .hero{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px 30px;
+      gap: 20px;
+    background-color:white;
+    }
+
+    .hero-text{
+      flex: 1;
+    }
+
+    .hero-text h1{
+      font-size: 45px;
+      color: #222;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p{
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .hero-text button{
+      padding: 12px 25px;
+      border: none;
+      background: orange;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .hero-text button:hover{
+      background: darkorange;
+    }
+
+    .hero-img{
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero-img img{
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+    }
+
+    /* Cards Section */
+    .cards{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 40px 30px;
+    }
+
+    .card{
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s;
+      border-color: #555;
+      border-width: 5px;
+      border-style: solid;
+    }
+
+    .card:hover{
+      transform: translateY(-5px);
+    }
+
+    .card h3{
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .card p{
+      color: #555;
+      font-size: 16px;
+    }
+
+    /* Footer */
+    footer{
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+      margin-top: 20px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 900px){
+      .hero{
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text h1{
+        font-size: 35px;
+      }
+
+      .cards{
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px){
+      nav{
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav ul{
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .cards{
+        grid-template-columns: 1fr;
+      }
+
+      .hero-text h1{
+        font-size: 28px;
+      }
+
+      .hero-text p{
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+    <h2>இணைய தமிழ் கல்வி கழகம்</h2>
+    <ul>
+      <li><a href="#special">சிறப்பம்சங்கள்</a></li>
+      <li><a href="#aims">குறிக்கோள்கள்</a></li>
+      <li><a href="#uses">பயன்பாடுகள்</a></li>
+    
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>இணைய தமிழ் கல்வி கழகம்</h1>
+
+      <p>தமிழ் இணையக் கல்விக்கழகம் (Tamil Virtual Academy - TVA) என்பது, தமிழ்நாடு அரசால் நிறுவப்பட்ட ஒரு நிறுவனம். இது, இணையம் வழியாகத் தமிழ் மொழி, இலக்கியம், கலை, பண்பாடு ஆகியவற்றைக் கற்பிக்கவும், உலகெங்கும் வாழும் தமிழர்களுக்கும், பிற ஆர்வமுள்ளவர்களுக்கும் தமிழ் சார்ந்த கல்வி வளங்களை வழங்கவும், தமிழ் கணினியியல் (Tamil Computing) போன்ற துறைகளில் மேம்பட்ட ஆய்வுகளை மேற்கொள்ளவும் செயல்படுகிறது. 2001-ல் தமிழ் இணையப் பல்கலைக்கழகமாகத் தொடங்கப்பட்டு, பின்னர் தமிழ் இணையக் கல்விக்கழகம் எனப் பெயர் மாற்றம் செய்யப்பட்டது. 
+</p>
+    
+    </div>
+
+    <div class="hero-img"  height="400px">
+      <img src="tamil virtual academy.png" alt="Sample Image"><br><br><br>
+      <h5>தமிழ் இணைய கல்விக்கழக வலைதள இணைப்பு</h5>
+      <br>
+      <a href="https://www.tamilvu.org/" target="_blank"><button>தொடர்க</button></a>
+    </div>
+  </section>
+
+  <!-- Cards Section -->
+  <section class="cards">
+    <div class="card">
+      <h3>மின்னூலகம்</h3>
+      <a href="https://tamildigitallibrary.in/" target="_blank"><p>தமிழ் மின்னூலகம்</p></a>
+    </div>
+
+    <div class="card">
+      <h3>மின் பாடப்புத்தகங்கள்</h3>
+    <a href="https://www.tntextbooks.in/p/school-books.html" target="_blank"><p>தமிழ்நாடு பள்ளி மின் பாடப்புத்தகங்கள்</p></a>
+    </div>
+
+    <div class="card">
+      <h3>திருக்குறள்</h3>
+      <a href="https://tamilvalarchithurai.tn.gov.in/wp-content/uploads/2019/03/Thirukural-2-converted-1.pdf" target="_blank"><p>திருக்குறள் மின்னூல்</p></a>
+    </div>
+  </section>
+  <div id="special" class="card">
+    <h2>தமிழ் இணையக் கல்விக்கழகத்தின் சிறப்பம்சங்கள்</h2>
+    <br>
+<hr>
+    <h3>1. கல்வித் திட்டங்கள் (E-Learning)</h3>
+    <p>மழலையர் கல்வி, சான்றிதழ், பட்டயம் மற்றும் மேல்பட்டயம் போன்ற பல்வேறு நிலைகளில் தமிழ்மொழியை இணையவழியில் பயிற்றுவிக்கிறது.</p>
+      <h3> 2. மின்னூலகம் (E-Library)</h3>
+      <p>தமிழ் மொழியில் மின்னூல்களை இணையவழியாக அணுகவும், படித்தலும், பதிவுசெய்தலும், மற்றும் பகிர்வுசெய்தலும் செய்யவும்.</p>
+       <h3>3. கணித்தமிழ்ப் பணிகள் (Tamil Computing)</h3>
+       <p>தமிழ் மொழியை கணினியில் பயன்படுத்துவதற்கான தொழில்நுட்டுகள், மொழிபெயர்ப்புகள், மற்றும் தமிழ் இணையக் கல்வி தகவல் மாத்திரைகளைப் பயன்படுத்துவதற்கான வழிமுறைகள்.</p>
+       <h3>4.  பண்பாட்டு ஆவணப்படுத்தல்(Cultural documentation)</h3>
+       <p>தமிழ் பண்பாடுகளை இணையவழியாக ஆவணப்படுத்துவதற்கான வழிமுறைகள்.</p>
+</div>
+<br>
+<br>
+<br>
+<br>
+
+<div id="aims" class="card">
+  <h2>தமிழ் இணையக் கல்விக்கழகத்தின் குறிக்கோள்கள்</h2>
+  <br>
+<hr>
+  <h3>1. தமிழ் மொழி மற்றும் பண்பாட்டை மேம்படுத்துதல்</h3>
+  <p>தமிழ் மொழி மற்றும் பண்பாட்டை மேம்படுத்துவதற்கான கல்வி வளங்களை வழங்குதல்.</p>
+
+  <h3>2. உலகெங்கும் வாழும் தமிழர்களுக்கு கல்வி வழங்குதல்</h3>
+  <p>உலகெங்கும் வாழும் தமிழர்களுக்கு, குறிப்பாக தமிழ்நாட்டிற்கு வெளியே உள்ளவர்களுக்கு, தமிழ் மொழி மற்றும் பண்பாட்டை கற்பிக்கவும், அவர்களுக்கான கல்வி வளங்களை வழங்கவும்.</p>
+
+  <h3>3. தமிழ் கணினியியல் மேம்படுத்துதல்</h3>
+  <p>தமிழ் கணினியியல் துறையில் ஆராய்ச்சி மற்றும் மேம்பாட்டை ஊக்குவித்தல்.</p>
+
+  <h3>4. தமிழ் இணையக் கல்வியை முன்னேற்றுதல்</h3>
+  <p>தமிழ் இணையக் கல்வியை முன்னேற்றுவதற்கான புதிய தொழில்நுட்பங்கள் மற்றும் வழிமுறைகளை உருவாக்குதல்.</p>
+
+</div>
+<br>
+<br>
+<br>
+<br>
+<div id="uses" class="card">
+    <h2>தமிழ் இணையக் கல்விக்கழகத்தின் பயன்பாடுகள்</h2>
+    <br>
+    <hr>
+    <h3>1. தமிழ் கற்றல்</h3>
+    <p>தமிழ் மொழி மற்றும் இலக்கியம் கற்றல்.</p>
+    
+    <h3>2. தமிழ் பண்பாட்டை அறிதல்</h3>
+    <p>தமிழ் பண்பாட்டை அறிதல் மற்றும் அனுபவித்தல்.</p>
+    
+    <h3>3. தமிழ் கணினியியல் பயன்பாடுகள்</h3>
+    <p>தமிழ் கணினியியல் பயன்பாடுகளை உருவாக்குதல் மற்றும் பயன்படுத்துதல்.</p>
+    
+    <h3>4. தமிழ் இணையக் கல்வி வளங்களைப் பயன்படுத்துதல்</h3>
+    <p>தமிழ் இணையக் கல்வி வளங்களைப் பயன்படுத்துதல் மற்றும் பகிர்வுசெய்தல்.</p>`
+</div>
+<div id="photos">
+
+</div>
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 GURU BCA | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
